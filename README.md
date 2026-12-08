@@ -4,6 +4,8 @@ The goal of this project is to create a portfolio website about myself using Typ
 
 Site is hosted using Vercel, and is at the url https://alexpicard.info
 
+Github: https://github.com/Alexm-picard/CS601_TermProject_Picard
+
 To start up the app locally run:
 
 ```
