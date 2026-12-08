@@ -1,0 +1,699 @@
+{
+    "courseGroups": [
+        {
+            "heading": "Current Classes",
+            "courses": [
+                {
+                    "code": "METCS 601",
+                    "name": "Frontend Web Development",
+                    "image": "img/classes/metcs601.jpg",
+                    "alt": "",
+                    "required": "Yes",
+                    "why": "I'm taking this course to sharpen the frontend skills I use in my deployed projects and to satisfy a core requirement of the MS in Software Development.",
+                    "description": "Covers modern frontend web development, including HTML, CSS, and JavaScript/TypeScript, with a focus on building responsive, standards-compliant, and interactive web applications."
+                }
+            ]
+        },
+        {
+            "heading": "Completed Graduate Classes",
+            "courses": [
+                {
+                    "code": "METCS 673",
+                    "name": "Software Engineering",
+                    "image": "img/safedrop.jpg",
+                    "alt": "SafeDrop, the METCS 673 team project",
+                    "grade": "3.70",
+                    "why": "I took this course to practice building software on a team end-to-end, from requirements through delivery. Our team project was SafeDrop, where I was configuration lead.",
+                    "description": "A team-based software engineering course covering the full development lifecycle: requirements, design, implementation, testing, project management, and delivery of a working software product."
+                },
+                {
+                    "code": "METCS 521",
+                    "name": "Information Structures with Python",
+                    "image": "img/classes/metcs521.png",
+                    "alt": "",
+                    "grade": "3.33",
+                    "why": "I took this course to build a rigorous foundation in Python, the language I use most for ML and backend work.",
+                    "description": "An introduction to information structures with Python, covering core data types, functions, object-oriented design, file handling, and program organization."
+                },
+                {
+                    "code": "METCS 526",
+                    "name": "Data Structures and Algorithms",
+                    "image": "img/classes/metcs526.jpg",
+                    "alt": "",
+                    "grade": "4.00",
+                    "why": "I took this course to deepen my grounding in algorithmic problem solving and data structure design.",
+                    "description": "Covers classic data structures (lists, stacks, queues, trees, hash tables, graphs) and algorithms for searching, sorting, and graph traversal, with analysis of time and space complexity."
+                },
+                {
+                    "code": "METCS 622",
+                    "name": "Advanced Programming Techniques",
+                    "image": "img/classes/metcs622.svg",
+                    "alt": "",
+                    "grade": "2.00",
+                    "why": "I took this course to strengthen my Java skills, including concurrency, networking, and JVM-level programming techniques.",
+                    "description": "Advanced programming concepts in Java, including object-oriented design, generics, collections, concurrency and multithreading, networking, and database connectivity."
+                },
+                {
+                    "code": "METCS 665",
+                    "name": "Software Design and Patterns",
+                    "image": "img/classes/metcs665.jpg",
+                    "alt": "",
+                    "grade": "3.67",
+                    "why": "I took this course to learn to recognize and apply proven design patterns, which I now use in production systems like The Bullpen.",
+                    "description": "Software design principles and Gang of Four design patterns (creational, structural, and behavioral), applied to building maintainable, extensible object-oriented systems."
+                }
+            ]
+        },
+        {
+            "heading": "ECE/EET Classes",
+            "courses": [
+                {
+                    "code": "ECE 100",
+                    "name": "Elect & Comp Engineer Seminar",
+                    "image": "img/classes/ece100.jpg",
+                    "alt": "Printed circuit board",
+                    "grade": "3.33",
+                    "why": "I took this course to satisfy my Freshman Seminar class.",
+                    "description": "Introduces first-year and transfer students to different aspects of Electrical Engineering and Computer Engineering programs and exploration of career paths and professional responsibilities. Presentations will be made by the instructor, faculty, and industry speakers."
+                },
+                {
+                    "code": "ECE 101",
+                    "name": "Intro Elect & Comp Eng",
+                    "image": "img/IMG_7238.jpg",
+                    "alt": "Breadboard circuit",
+                    "grade": "3.67",
+                    "why": "I took this course to see an overview of all the possibilities in computer engineering.",
+                    "description": "Introduction to information and concepts of general use in Electrical and Computer Engineering. Topics include: the basic use of personal computers, mathematical concepts, and the development of problem-solving skills with professional communication. Students work in teams on projects involving digital and motor control."
+                },
+                {
+                    "code": "ECE 177",
+                    "name": "Intro Program for Engineers",
+                    "image": "img/classes/ece177.jpg",
+                    "alt": "",
+                    "grade": "2.67",
+                    "why": "I took this course to expand my knowledge of software development, which in this course was C.",
+                    "description": "Introduction to computer programming with emphasis on algorithms and an understanding of underlying hardware. Topics include syntax, variables, control structures, pointers, operations, functions, and input and output."
+                },
+                {
+                    "code": "ECE 198",
+                    "name": "Sel Top Elec & Computer Egr - Course Topic: Object-Oriented Programming",
+                    "image": "img/classes/ece198.png",
+                    "alt": "",
+                    "grade": "3.00",
+                    "why": "I took this course to expand my knowledge of software development, which in this course was C++.",
+                    "description": "This course was about learning the OOP language, C++. For a description that is similar to this, refer to COS 225."
+                },
+                {
+                    "code": "ECE 210",
+                    "name": "Electric Circuits I",
+                    "image": "img/classes/ece210.png",
+                    "alt": "",
+                    "grade": "4.00",
+                    "why": "I took this course to expand my knowledge of hardware development and for future prerequisites.",
+                    "description": "Topics include: Basic circuit laws and theorems, nodal analysis, op-amps, natural and forced responses of first and second-order systems, phasor concepts, solution of steady-state AC circuits, AC power calculations."
+                },
+                {
+                    "code": "ECE 275",
+                    "name": "Sequential Logic Systems",
+                    "image": "img/classes/ece275.png",
+                    "alt": "",
+                    "grade": "2.67",
+                    "why": "I took this course to expand my knowledge of firmware development and for future prerequisites.",
+                    "description": "Methods of design and testing for logic systems with memory. Includes procedures and the design of system tests, combinational design, multi-level circuits, logic minimization, sequential design, analysis and optimization and the use of computer tools for logic design."
+                },
+                {
+                    "code": "ECE 214",
+                    "name": "Electrical Circuits II",
+                    "image": "img/classes/ece214.png",
+                    "alt": "Step response of a series RLC circuit",
+                    "fit": true,
+                    "grade": "3.00",
+                    "why": "I took this course to expand my knowledge of hardware development and for future prerequisites.",
+                    "description": "Extension of ECE 210 introducing frequency response, basic filters, Bode plots, and Fourier Series, with lab exercise and circuit simulations to demonstrate concepts. Participants become familiar with circuit simulation, safety, and grounding considerations, instrumentation, e.g., oscilloscopes, signal sources, multimeters, and signal analyzers. Also of particular significance will be the development of technical writing skills."
+                },
+                {
+                    "code": "ECE 271",
+                    "name": "Microcomputer Arch & Appl",
+                    "image": "img/classes/ece271.png",
+                    "alt": "",
+                    "grade": "4.00",
+                    "why": "I took this course to expand my knowledge of firmware and software development.",
+                    "description": "The microcomputer and its component parts include microprocessors, registers, memory, and I/O. Programming in C and Assembly and applying the microcomputer in engineering systems."
+                },
+                {
+                    "code": "ECE 314",
+                    "name": "Signals & Systems",
+                    "image": "img/classes/ece314.png",
+                    "alt": "",
+                    "grade": "1.0",
+                    "why": "I took this course to expand my knowledge of signal analysis and for future prerequisites.",
+                    "description": "Analysis of continuous linear time-invariant systems including Fourier series, Fourier transforms, Laplace transform techniques and their applications; transformation and properties of continuous signals and systems, convolution, transfer functions and state variable system representations."
+                },
+                {
+                    "code": "ECE 331",
+                    "name": "Intro to UNIX Systems Admin",
+                    "image": "img/classes/ece331.jpg",
+                    "alt": "Bash shell in a Linux terminal",
+                    "grade": "W",
+                    "why": "I'm taking this course to better understand server basics.",
+                    "description": "Topics include hardware and devices, file systems, user management, backup and recovery, application management, and network services such as NFS, NIS, DNS, DHCP, electronic mail, and Web servers. Problem-solving and diagnostic methods, performance tuning, legal and professional issues, ethics and policies, and security aspects of hosts on the Internet are discussed. Students gain hands-on experience and complete a project."
+                },
+                {
+                    "code": "ECE 342",
+                    "name": "Electronics I",
+                    "image": "img/classes/ece342.jpg",
+                    "alt": "",
+                    "grade": "2.7",
+                    "why": "I took this course to expand my knowledge of hardware development.",
+                    "description": "Investigates semiconductor fundamentals of the p-n junction, BJT and MOSFET. Static and low-frequency dynamic models are developed and utilized in design and analysis. Explores basic electronic circuit building blocks based on diodes, BJT's MOSFET's and fully-compensated op-amps. Digital efforts are concentrated in the CMOS and pseudo-NMOS areas."
+                },
+                {
+                    "code": "ECE 405",
+                    "name": "Computer Engineer Design Proj",
+                    "image": "img/classes/ece405.jpg",
+                    "alt": "",
+                    "grade": "3.0",
+                    "why": "I took this course as it is the first of three senior project semesters.",
+                    "description": "First of a three-semester sequence of courses involving the design, implementation, and reporting of an engineering device, system or software package by an individual student or small group. Part one: project selection, feasibility studies and proposal writing."
+                },
+                {
+                    "code": "ECE 406",
+                    "name": "Computer Engineer Design Proj",
+                    "image": "img/classes/ece406.jpg",
+                    "alt": "",
+                    "grade": "2.67",
+                    "why": "I took this course as it is the second of three semester-long senior project.",
+                    "description": "Second of a three-semester sequence of courses involving the design, implementation, and reporting of an engineering device, system or software package by an individual student or small group. Part two: resource location, module debugging, prototype testing."
+                },
+                {
+                    "code": "ECE 471",
+                    "name": "Embedded Systems",
+                    "image": "img/classes/ece471.jpg",
+                    "alt": "Raspberry Pi 4 Model B",
+                    "grade": "4.0",
+                    "why": "I took this course to expand my knowledge of firmware and software development.",
+                    "description": "Application of micro-processors to the solution of design problems, including hardware characteristics, peripheral control techniques and system development."
+                },
+                {
+                    "code": "ECE 473",
+                    "name": "Computer Arch & Organization",
+                    "image": "img/classes/ece473.jpg",
+                    "alt": "",
+                    "grade": "4.0",
+                    "why": "I'm taking this course to help round out my skills as a computer engineer, helping in my firmware engineering side.",
+                    "description": "Evolution, design implementation, and evaluation of state-of-the-art systems; the organization and structure of computer systems; the architecture of single-processor computer systems; Memory Systems, including interleaving, hierarchies, virtual memory and cache implementations; Communications and I/O, including bus architectures, disk arrays, and DMA."
+                },
+                {
+                    "code": "ECE 486",
+                    "name": "Digital Signal Processing",
+                    "image": "img/classes/ece486.jpg",
+                    "alt": "Sampling a continuous-time signal",
+                    "fit": true,
+                    "grade": "3.0",
+                    "why": "I took this course as it helped with understanding of analog and digital signals",
+                    "description": "A study of discrete-time signals and systems, Z-transforms, discrete Fourier series, and transforms. Efficient implementations of discrete-time system and design of IIR, FIR, and multirate digital filter structures."
+                },
+                {
+                    "code": "ECE 498",
+                    "name": "Topics in Elec & Computer Engineering",
+                    "image": "img/classes/ece498.jpg",
+                    "alt": "",
+                    "required": "No",
+                    "why": "I'm taking this course as need one extra credit in ECE for a technical credit and this embedded system design class counts as one credit hour.",
+                    "description": "Topics in electrical engineering not regularly covered in other courses. May include advanced microprocessor applications, robot applications, instrumentation semiconductor technology, introduction to VLSI design and microwave acoustics. Content can be varied to suit current needs."
+                },
+                {
+                    "code": "EET 486",
+                    "name": "Project Management",
+                    "image": "img/classes/eet486.png",
+                    "alt": "Gantt chart of a project schedule",
+                    "fit": true,
+                    "grade": "4.0",
+                    "why": "I took this course for a formal management course.",
+                    "description": "Covers the basics with particular emphasis on Technical Project Management. Includes designing a project plan, selecting and allocating resources, team-building skills, project plan implementation, and other topics relevant to Project Management. Focuses on developing the skills needed to effectively manage a variety of technical projects, and to prepare students for certification as Project Management Professionals (PMP)."
+                },
+                {
+                    "code": "ECE 403",
+                    "name": "Elec & Comp Eng Design Project",
+                    "image": "img/classes/ece403.jpg",
+                    "alt": "Oscilloscope on an electronics bench",
+                    "grade": "3.00",
+                    "why": "I took this course as it was the last semester of a three-semester-long project.",
+                    "description": "Third of a three-semester sequence of courses involving the design, implementation, and reporting of an engineering device, system or software package by an individual student or small group. Part three: written and oral presentation of the completed project."
+                },
+                {
+                    "code": "ECE 491",
+                    "name": "Deep Learning",
+                    "image": "img/pinn-plot.jpg",
+                    "alt": "Multi-fidelity PINN results from my ECE 491 final project",
+                    "fit": true,
+                    "grade": "4.00",
+                    "why": "I took this course as it helped me learn even more about AI and deep learning.",
+                    "description": "This course is an introduction to deep learning, a branch of machine learning concerned with the development and application of deep artificial neural networks. Topics include convolution neural networks, recurrent neural networks, and their applications for various engineering and scientific problems. Students should know at least one high-level programming language. This course will use Python and give tutorials on Python programming. Students will gain hands-on experience of developing, training, and evaluating deep learning models to solve sophisticated problems."
+                },
+                {
+                    "code": "ECE 498",
+                    "name": "Selected Topics in Electrical and Computer Engineering",
+                    "image": "img/classes/ece498-2.jpg",
+                    "alt": "",
+                    "grade": "3.00",
+                    "why": "I took this course as it helped me learn how to write more secure code and prevent hacks.",
+                    "description": "Topics in electrical engineering not regularly covered in other courses. May include advanced microprocessor applications, robot applications, instrumentation semiconductor technology, introduction to VLSI design and microwave acoustics. Content can be varied to suit current needs. May be repeated for credit, with departmental permission, if topics differ for a total of 9 completions and 27 total credits. (This topic is covering the foundations of cyber security)"
+                }
+            ]
+        },
+        {
+            "heading": "Computer Science Classes",
+            "courses": [
+                {
+                    "code": "COS 140",
+                    "name": "Foundations of Computer Sci",
+                    "image": "img/classes/cos140.png",
+                    "alt": "",
+                    "grade": "4.0",
+                    "why": "I'm taking this course as it is required for the COS minor.",
+                    "description": "A rigorous, non-programming introduction to the field of computer science. Several core areas of computer science are introduced, including digital logic, computer organization and architecture, operating systems, programming languages, and computer networks. For each, particular solutions to fundamental problems in the area are studied in depth to expose the student to what the field is actually about how computer scientists think. No programming is taught or required in the course."
+                },
+                {
+                    "code": "COS 225",
+                    "name": "Object-Oriented Design, Proj",
+                    "image": "img/classes/cos225.png",
+                    "alt": "UML class diagram showing inheritance",
+                    "fit": true,
+                    "grade": "3.3",
+                    "why": "I'm taking this course to get into the Computer Science department and this class is a base requirement.",
+                    "description": "Introduces the student to the fundamental principles of object-oriented design and programming using a high-level object-oriented language. Focuses on the specification, design, and implementation of classes and the interactions between classes, inheritance, abstract classes, and polymorphism. Introduces fundamental data structures including stacks, queues, lists, and binary trees."
+                },
+                {
+                    "code": "COS 226",
+                    "name": "Intro Data Struct & Algorithms",
+                    "image": "img/classes/cos226.png",
+                    "alt": "",
+                    "grade": "2.7",
+                    "why": "I took this course to better understand data structures, and for higher-level computer science courses.",
+                    "description": "Introduction to the fundamental principles of data structures, including their use, specification, and implementation, as well as fundamental principles of algorithms related to data structures. Data structures covered include lists, trees, graphs, and hash tables. Also covers the fundamentals of algorithm analysis and a basic introduction to NP-completeness."
+                },
+                {
+                    "code": "COS 250",
+                    "name": "Discrete Structures",
+                    "image": "img/classes/cos250.jpg",
+                    "alt": "Directed graph with labeled edges",
+                    "fit": true,
+                    "grade": "2.67",
+                    "why": "I'm taking this course as it will satisfy my discrete mathematics credit.",
+                    "description": "Introduction to discrete structures used in various areas of computer science. Topics include logic, sets, relations, functions, cardinality, enumeration, and computability."
+                },
+                {
+                    "code": "COS 331",
+                    "name": "Operating Systems",
+                    "image": "img/classes/cos331.jpg",
+                    "alt": "Kernel panic on an information kiosk",
+                    "grade": "2.33",
+                    "why": "A OS course is required for the major and this counts towards the electives of my CS minor",
+                    "description": "Study of the structure of current computer operating systems. Topics include I/O management, memory management, multiprogramming, linking loaders, real and virtual systems, batch and time sharing."
+                },
+                {
+                    "code": "COS 475",
+                    "name": "Machine Learning",
+                    "image": "img/classes/cos475.png",
+                    "alt": "",
+                    "required": "No",
+                    "why": "I'm taking this course to understand more about the machine learning process",
+                    "description": "Machine Learning is the study of how to build computer systems that learn from experience. It is a subfield of Artificial Intelligence and requires a good background knowledge in linear algebra (LA) and probability. The course will explain how to build systems that learn and adapt using examples from real-world applications. Main topics covered in this course includes supervised learning such as classification and regression, lasso, feature selection, neural networks, random forest, support vector machines, unsupervised learning like PCA, clustering, and GMM, deep convolutional neural network, generative adversarial networks, and reinforcement learning."
+                },
+                {
+                    "code": "COS 420",
+                    "name": "Intro to Software Engineering",
+                    "image": "img/classes/cos420.png",
+                    "alt": "Sprint task board",
+                    "fit": true,
+                    "grade": "4.00",
+                    "why": "I took this course as it helped me think like a Software Engineer.",
+                    "description": "A broad view of software engineering which introduces a variety of software engineering techniques which can be applied to practical software projects. Topics include process models, human factors, software specification; software design, programming techniques and tools, and validation."
+                },
+                {
+                    "code": "COS 442",
+                    "name": "Cloud Computing",
+                    "image": "img/classes/cos442.jpg",
+                    "alt": "Data center server racks",
+                    "grade": "3.67",
+                    "why": "I took this course as it gave me a better understanding of software development in the cloud.",
+                    "description": "The National Institute of Standards and Technology (NIST) defines cloud computing as \"a model for enabling ubiquitous, convenient, on-demand network access to a shared pool of configurable computing resources (e.g., networks, servers, storage, applications and services) that can be rapidly provisioned and released with minimal management effort or service provider interaction.\" This course will study the technologies underpinning the rapid expansion of this computing paradigm, the problem-solving capabilities enabled by the cloud, and provide the student with hands-on experience in utilizing cloud services for scientific research. It will focus on the virtualization of computational resources, cloud storage models, distributed computing in the cloud, and important applications areas such as big data analytics. COS 442 and COS 542 cannot both be taken for credit. If COS 542 was taken as a topics course in COS 598, it cannot be repeated for credit."
+                }
+            ]
+        },
+        {
+            "heading": "Math Classes",
+            "courses": [
+                {
+                    "code": "MAT 111",
+                    "name": "College Algebra",
+                    "image": "img/classes/mat111.jpg",
+                    "alt": "Graph of a polynomial function",
+                    "fit": true,
+                    "grade": "4.00",
+                    "why": "I took this course as a high school dual-credit course.",
+                    "description": "This course focuses on variables, functions, and equations involving functions. Topics include general concepts of functions and properties of power, quadratic, polynomial, rational, exponential, and logarithmic functions, as well as corresponding equations."
+                },
+                {
+                    "code": "MAT 122",
+                    "name": "Pre-Calculus",
+                    "image": "img/classes/mat122.jpg",
+                    "alt": "",
+                    "grade": "3.33",
+                    "why": "I took this course as a high school dual-credit course.",
+                    "description": "Polynomial functions, rational functions, exponential functions, and logarithmic functions are covered. Special emphasis is placed on the trigonometric functions. Other topics include composite and inverse functions, and analytic geometry."
+                },
+                {
+                    "code": "MAT 126",
+                    "name": "Calculus I",
+                    "image": "img/classes/mat126.png",
+                    "alt": "",
+                    "grade": "3.33",
+                    "why": "I took this course to reinforce my previous Calculus I course.",
+                    "description": "An introduction to calculus for students in mathematics, engineering, and the sciences. Covers the differential calculus of the algebraic, trigonometric, exponential, and logarithmic functions, concluding with the definite integral and the fundamental theorem of calculus. The approach is intuitive and geometric, with an emphasis on understanding the basic concepts of function, limit, derivative and integral."
+                },
+                {
+                    "code": "MAT 127",
+                    "name": "Calculus II",
+                    "image": "img/classes/mat127.png",
+                    "alt": "Midpoint Riemann sum of a cubic function",
+                    "fit": true,
+                    "grade": "2.00",
+                    "why": "I took this course to satisfy my Calculus II credit.",
+                    "description": "Completes the study of single-variable calculus. Topics covered include inverse trigonometric functions, hyperbolic functions, methods of integration, improper integrals, indeterminate forms, parametric equations, polar coordinates, and infinite series."
+                },
+                {
+                    "code": "MAT 228",
+                    "name": "Calculus III",
+                    "image": "img/classes/mat228.jpg",
+                    "alt": "",
+                    "grade": "2.67",
+                    "why": "I took this course to satisfy my Calculus III credit.",
+                    "description": "For students of mathematics, engineering, and the sciences. Vector algebra, geometry, and calculus; multivariable differential and integral calculus, including the theorems of Gauss, Green, and Stokes."
+                },
+                {
+                    "code": "MAT 258",
+                    "name": "Int Diff Equa W/Linear Alg",
+                    "image": "img/classes/mat258.png",
+                    "alt": "",
+                    "grade": "2.33",
+                    "why": "I took this course to satisfy my differential equations with linear algebra credit.",
+                    "description": "An introduction to elementary linear algebra and ordinary differential equations including applications."
+                },
+                {
+                    "code": "STS 332",
+                    "name": "Statistics for Engineers",
+                    "image": "img/classes/sts332.png",
+                    "alt": "",
+                    "grade": "3.3",
+                    "why": "I'm taking this course to satisfy my statistics course.",
+                    "description": "Statistical methods applicable to engineering including theory and application of classical and nonparametric methods."
+                }
+            ]
+        },
+        {
+            "heading": "General Education and Physics Classes",
+            "courses": [
+                {
+                    "code": "PHY 121",
+                    "name": "Phy Eng & Physical Sci I",
+                    "image": "img/classes/phy121.jpg",
+                    "alt": "",
+                    "grade": "3.67",
+                    "why": "I took this course to satisfy my Physics I credit.",
+                    "description": "An introductory calculus-based physics course, primarily serving students majoring in engineering or the physical sciences. Treats mechanics and acoustics."
+                },
+                {
+                    "code": "PHY 122",
+                    "name": "Phy Eng & Physical Sci II",
+                    "image": "img/download.jpg",
+                    "alt": "",
+                    "grade": "3.33",
+                    "why": "I took this course to satisfy my Physics II credit.",
+                    "description": "A continuation of PHY 121 including electricity, magnetism, and optics."
+                },
+                {
+                    "code": "PSY 100",
+                    "name": "General Psychology",
+                    "image": "img/classes/psy100.jpg",
+                    "alt": "",
+                    "grade": "4.00",
+                    "why": "I took this course as a high school dual-credit course.",
+                    "description": "Provides a general introduction to psychology, the scientific study of behavior and mental processes. The course presents major theoretical perspectives, methodologies, and key findings in physiological, cognitive, motivation, learning, developmental, personality, abnormal, and social psychology."
+                },
+                {
+                    "code": "HTY 103",
+                    "name": "United States History I",
+                    "image": "img/classes/hty103.jpg",
+                    "alt": "",
+                    "grade": "3.67",
+                    "why": "I took this course as a high school dual-credit course.",
+                    "description": "Surveys broad themes and developments in United States history from the pre-contact period through the Civil War and Reconstruction."
+                },
+                {
+                    "code": "HTY 104",
+                    "name": "United States History II",
+                    "image": "img/classes/hty104.jpg",
+                    "alt": "Buzz Aldrin on the Moon, Apollo 11",
+                    "grade": "3.67",
+                    "why": "I took this course as a high school dual-credit course.",
+                    "description": "Surveys broad themes and developments in United States history from the Civil War and Reconstruction through the present."
+                },
+                {
+                    "code": "ENG 101",
+                    "name": "College Composition",
+                    "image": "img/classes/eng101.jpg",
+                    "alt": "",
+                    "grade": "3.67",
+                    "why": "I took this course as a high school dual-credit course.",
+                    "description": "The first part of a two-semester sequence in writing, reading, and critical thinking. Emphasis on expository prose, including rhetorical strategies such as observation, explanation, and persuasion. Development of awareness and refinement of the student's own writing process. Some attention to grammar and syntax, as warranted by student writing."
+                },
+                {
+                    "code": "CHY 121",
+                    "name": "General Chemistry I",
+                    "image": "img/classes/chy121.jpg",
+                    "alt": "",
+                    "grade": "3.00",
+                    "why": "I took this course as a high school dual-credit course.",
+                    "description": "The first semester of a two-semester lecture and laboratory course in general chemistry. Topics will include the study of the states of matter, structure of matter, chemical reaction, stoichiometric problems, solutions, periodic relationships and periodic table."
+                },
+                {
+                    "code": "KPE 253",
+                    "name": "Lifelong Wellness",
+                    "image": "img/classes/kpe253.jpg",
+                    "alt": "",
+                    "grade": "3.00",
+                    "why": "I took this course online for a high school dual-credit course.",
+                    "description": "Students will gain scientific evidence-based knowledge and skills in assessing their wellness, practicing a healthy lifestyle, and pursuing goals for a wellness behavior change. The focus will be on lifelong, primary prevention as a way to contribute to a richer quality of life."
+                },
+                {
+                    "code": "CMJ 103",
+                    "name": "Public Speaking",
+                    "image": "img/classes/cmj103.jpg",
+                    "alt": "",
+                    "grade": "4.00",
+                    "why": "I took this course to satisfy my public speaking credit.",
+                    "description": "The nature and problems of public speech communication, with practical experience in representative speaking situations."
+                },
+                {
+                    "code": "INV 121",
+                    "name": "Fundamentals of Innovation",
+                    "image": "img/classes/inv121.png",
+                    "alt": "",
+                    "grade": "3.00",
+                    "why": "I took this course to satisfy my art general education credit.",
+                    "description": "Regardless of one's field of study, students need to be able to identify problems and generate solutions, communicate these solutions effectively, and test and implement them successfully. In this course, you will use the Innovation Engineering process and system, that incorporates skills and teaches students how to rapidly innovate and solve everyday problems. This course is designed to provide a complete overview of the Innovation Engineering system."
+                },
+                {
+                    "code": "ANT 101",
+                    "name": "Int Ant: Human Origin/Prehist",
+                    "image": "img/classes/ant101.jpg",
+                    "alt": "Homo habilis skull, KNM-ER 1813",
+                    "grade": "2.00",
+                    "why": "I took this course to satisfy my cultural diversity general education credit.",
+                    "description": "A survey course focusing on the evolution of humankind, the development of culture, and the beginnings of civilization."
+                },
+                {
+                    "code": "CIE 210",
+                    "name": "Sustain in Engineering",
+                    "image": "img/classes/cie210.jpg",
+                    "alt": "Solar panels at the Discovery Solar Energy Center, Kennedy Space Center",
+                    "grade": "2.00",
+                    "why": "I took this course to satisfy my population and the environment general education credit.",
+                    "description": "Introduction to sustainability and sustainable development concepts; the role of engineers in sustainable development; ethical dimension of sustainable development-engineers, technology, and ethics; measuring sustainability; green and sustainable materials; engineers as problem solvers and curators of the planet."
+                }
+            ]
+        }
+    ],
+    "imageCredits": [
+        {
+            "course": "ECE 100",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Printed_Circuit_Board_9990.jpg\" target=\"_blank\" rel=\"noreferrer\">Printed Circuit Board 9990.jpg</a> by Ashley Pomeroy, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY 4.0</a>"
+        },
+        {
+            "course": "ECE 331",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Linux_command-line._Bash._GNOME_Terminal._screenshot.png\" target=\"_blank\" rel=\"noreferrer\">Linux command-line. Bash. GNOME Terminal. screenshot.png</a> by The GNOME Project, <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\" target=\"_blank\" rel=\"noreferrer\">GPL</a>"
+        },
+        {
+            "course": "ECE 403",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:BWD_530A_oscilloscope_and_Mini-Lab_603A.jpg\" target=\"_blank\" rel=\"noreferrer\">BWD 530A oscilloscope and Mini-Lab 603A.jpg</a> by Peter Seligman, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
+        },
+        {
+            "course": "ECE 471",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg\" target=\"_blank\" rel=\"noreferrer\">Raspberry Pi 4 Model B - Top.jpg</a> by Laserlicht, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
+        },
+        {
+            "course": "ECE 486",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Nyquist_sampling.gif\" target=\"_blank\" rel=\"noreferrer\">Nyquist sampling.gif</a> by Jacopo Bertolotti, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
+        },
+        {
+            "course": "COS 250",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Graph_example_(Graph_theory).png\" target=\"_blank\" rel=\"noreferrer\">Graph example (Graph theory).png</a> by Römert, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
+        },
+        {
+            "course": "COS 331",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Information_kiosk_-_kernel_panic.jpg\" target=\"_blank\" rel=\"noreferrer\">Information kiosk - kernel panic.jpg</a> by MaciejLa, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
+        },
+        {
+            "course": "COS 442",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\" target=\"_blank\" rel=\"noreferrer\">BalticServers data center.jpg</a> by BalticServers.com, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
+        },
+        {
+            "course": "MAT 111",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Polynomial_degree_8.png\" target=\"_blank\" rel=\"noreferrer\">Polynomial degree 8.png</a> by Luxure, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
+        },
+        {
+            "course": "HTY 104",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg\" target=\"_blank\" rel=\"noreferrer\">Aldrin Apollo 11 original.jpg</a> by Neil Armstrong, Public domain"
+        },
+        {
+            "course": "ANT 101",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Homo_habilis-KNM_ER_1813.jpg\" target=\"_blank\" rel=\"noreferrer\">Homo habilis-KNM ER 1813.jpg</a> by José-Manuel Benito Álvarez (España), Public domain"
+        },
+        {
+            "course": "CIE 210",
+            "html": "photo by NASA, <a href=\"https://images.nasa.gov/details/KSC-20210527-PH-FMX01_0150\" target=\"_blank\" rel=\"noreferrer\">KSC-20210527-PH-FMX01_0150</a>, public domain"
+        },
+        {
+            "course": "ECE 405",
+            "html": "image by <a href=\"https://www.freepik.com\" target=\"_blank\" rel=\"noreferrer\">Freepik</a>"
+        },
+        {
+            "course": "ECE 406",
+            "html": "image from <a href=\"https://www.vecteezy.com\" target=\"_blank\" rel=\"noreferrer\">Vecteezy</a>"
+        },
+        {
+            "course": "METCS 601",
+            "html": "<a href=\"https://unsplash.com/photos/bYiw48KLbmw\" target=\"_blank\" rel=\"noreferrer\">photo</a> by Pankaj Patel on Unsplash, <a href=\"https://unsplash.com/license\" target=\"_blank\" rel=\"noreferrer\">Unsplash License</a>"
+        },
+        {
+            "course": "METCS 521",
+            "html": "Python logo, a trademark of the Python Software Foundation, from <a href=\"https://www.python.org/community/logos/\" target=\"_blank\" rel=\"noreferrer\">python.org</a>"
+        },
+        {
+            "course": "METCS 526",
+            "html": "image from <a href=\"https://blog.logrocket.com/know-your-javascript-data-structures/\" target=\"_blank\" rel=\"noreferrer\">LogRocket Blog, \"Know your JavaScript data structures\"</a>"
+        },
+        {
+            "course": "METCS 622",
+            "html": "Java logo, a trademark of Oracle, from <a href=\"https://en.wikipedia.org/wiki/File:Java_programming_language_logo.svg\" target=\"_blank\" rel=\"noreferrer\">Wikipedia</a>"
+        },
+        {
+            "course": "ECE 177",
+            "html": "image from <a href=\"https://btechgeeks.com/c-program-to-print-hello-world/\" target=\"_blank\" rel=\"noreferrer\">BTechGeeks</a>"
+        },
+        {
+            "course": "ECE 198",
+            "html": "image from <a href=\"https://www.freecodecamp.org/news/how-to-compile-your-c-code-in-visual-studio-code/\" target=\"_blank\" rel=\"noreferrer\">\"How to compile your C++ code in Visual Studio Code\"</a> by Bolaji Ayodeji, freeCodeCamp"
+        },
+        {
+            "course": "ECE 342",
+            "html": "Hitachi J100A inverter, from the <a href=\"https://engineering.fandom.com/wiki/File:HitachiJ100A.jpg\" target=\"_blank\" rel=\"noreferrer\">Engineering Wiki (Fandom)</a>"
+        },
+        {
+            "course": "ECE 473",
+            "html": "image from <a href=\"https://www.sigarch.org/\" target=\"_blank\" rel=\"noreferrer\">ACM SIGARCH</a>"
+        },
+        {
+            "course": "COS 140",
+            "html": "image from <a href=\"https://codehs.com\" target=\"_blank\" rel=\"noreferrer\">CodeHS</a>"
+        },
+        {
+            "course": "MAT 122",
+            "html": "image from <a href=\"https://www.shutterstock.com/image-photo/414658900\" target=\"_blank\" rel=\"noreferrer\">Shutterstock</a>"
+        },
+        {
+            "course": "MAT 228",
+            "html": "thumbnail from <a href=\"https://www.youtube.com/watch?v=lbutEEz-1pw\" target=\"_blank\" rel=\"noreferrer\">\"Calculus 3 Final Review (Part 2)\"</a> by Ludus, YouTube"
+        },
+        {
+            "course": "ENG 101",
+            "html": "image from <a href=\"https://myperfectpaper.net/blog/how-to-write-an-essay/how-to-start-an-essay\" target=\"_blank\" rel=\"noreferrer\">MyPerfectPaper, \"How to start an essay\"</a>"
+        },
+        {
+            "course": "INV 121",
+            "html": "Innovation Engineering Blue Belt image from <a href=\"https://eurekaranch.com\" target=\"_blank\" rel=\"noreferrer\">Eureka! Ranch</a>"
+        },
+        {
+            "course": "CHY 121",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Brand_volumetric_flask_100ml.jpg\" target=\"_blank\" rel=\"noreferrer\">Brand volumetric flask 100ml.jpg</a> by Lucasbosch, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
+        },
+        {
+            "course": "CMJ 103",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Public_Speaking_Man.svg\" target=\"_blank\" rel=\"noreferrer\">Public Speaking Man.svg</a> by Vectortoons, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
+        },
+        {
+            "course": "COS 226",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Binary_search_tree.svg\" target=\"_blank\" rel=\"noreferrer\">Binary search tree.svg</a> by Dcoetzee, Public domain"
+        },
+        {
+            "course": "COS 475",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Artificial_Neural_Network_with_Chip.jpg\" target=\"_blank\" rel=\"noreferrer\">Artificial Neural Network with Chip.jpg</a> by mikemacmarketing, <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY 2.0</a>"
+        },
+        {
+            "course": "ECE 210",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Breadboard_and_resistors.jpg\" target=\"_blank\" rel=\"noreferrer\">Breadboard and resistors.jpg</a> by Toluaj, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
+        },
+        {
+            "course": "ECE 275",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:JK_flip-flop_with_clock_enable.jpg\" target=\"_blank\" rel=\"noreferrer\">JK flip-flop with clock enable.jpg</a> by Lambtron, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
+        },
+        {
+            "course": "ECE 314",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Fourier_transform,_Fourier_series,_DTFT,_DFT.svg\" target=\"_blank\" rel=\"noreferrer\">Fourier transform, Fourier series, DTFT, DFT.svg</a> by Bob K, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
+        },
+        {
+            "course": "ECE 498 (Embedded Systems)",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Pico_2_microcontroller_development_board_001.jpg\" target=\"_blank\" rel=\"noreferrer\">Raspberry Pi Pico 2 microcontroller development board 001.jpg</a> by Shoot stufz, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
+        },
+        {
+            "course": "ECE 498 (Cyber Security)",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Cybersecurity.png\" target=\"_blank\" rel=\"noreferrer\">Cybersecurity.png</a> by jaydeep_, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
+        },
+        {
+            "course": "HTY 103",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:New_Map_of_North_America_(1763).JPG\" target=\"_blank\" rel=\"noreferrer\">New Map of North America (1763).JPG</a> by Robert Sayer, Public domain"
+        },
+        {
+            "course": "KPE 253",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Morning_Yoga_(134921595).jpeg\" target=\"_blank\" rel=\"noreferrer\">Morning Yoga (134921595).jpeg</a> by Baruc Acosta, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
+        },
+        {
+            "course": "MAT 126",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Graph_of_parabola_and_tangent_line.png\" target=\"_blank\" rel=\"noreferrer\">Graph of parabola and tangent line.png</a> by The Editor's Apprentice, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
+        },
+        {
+            "course": "MAT 258",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Slope_Field_2b.jpg\" target=\"_blank\" rel=\"noreferrer\">Slope Field 2b.jpg</a> by jjbeard, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
+        },
+        {
+            "course": "PHY 121",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Ideal_projectile_motion_for_different_angles.svg\" target=\"_blank\" rel=\"noreferrer\">Ideal projectile motion for different angles.svg</a> by Cmglee, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
+        },
+        {
+            "course": "PSY 100",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Gray728.svg\" target=\"_blank\" rel=\"noreferrer\">Gray728.svg</a> by Mysid, Public domain"
+        }
+    ]
+}

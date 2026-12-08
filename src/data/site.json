@@ -1,0 +1,189 @@
+{
+    "navItems": [
+        {
+            "id": "home",
+            "label": "Home",
+            "icon": "fa-solid fa-house"
+        },
+        {
+            "id": "about",
+            "label": "About",
+            "icon": "fa-solid fa-user"
+        },
+        {
+            "id": "portfolio",
+            "label": "Portfolio",
+            "icon": "fa-solid fa-briefcase"
+        },
+        {
+            "id": "blogs",
+            "label": "Classes",
+            "icon": "fa-solid fa-graduation-cap"
+        },
+        {
+            "id": "contact",
+            "label": "Contact",
+            "icon": "fa-solid fa-envelope-open"
+        }
+    ],
+    "resume": {
+        "label": "Download CV",
+        "href": "img/Alex-Picard-Resume.pdf"
+    },
+    "transcripts": [
+        {
+            "label": "BU Transcript",
+            "href": "img/Alex-Picard-BU-Transcript.pdf"
+        },
+        {
+            "label": "UMaine Transcript",
+            "href": "img/Alex-Picard-UMaine-Transcript.pdf"
+        }
+    ],
+    "intro": "I am a software engineer who builds and operates production AI/ML systems. I hold a B.S. in Computer Engineering with a Minor in Computer Science from the University of Maine (2021-2025) and am currently pursuing an M.S. in Software Development at Boston University (2025-2027). I work as an ML Data Associate II at Amazon, designing adversarial prompts and evaluating multimodal training data for large language models. Outside of work, I shipped and operate two production platforms: StudyForesight, a full-stack RAG study platform, and The Bullpen, a self-hosted baseball analytics platform serving four ML models at p99 34 ms under a verified 300 req/s. In my free time, I enjoy going to last minute events, taking pictures, and learning new technologies. I am from Caribou, Maine, currently based in Brookline, MA, and open to opportunities throughout the United States. My specialties include software engineering, machine learning, and firmware engineering.",
+    "aboutText": "As previously stated on the home page, I'm from Caribou, Maine and have done many different things from sports all four years of high school to reaching the rank of Eagle Scout and Brotherhood in the Scouts and the Order of the Arrow respectively. I learn best by building: outside of work and school I have taught myself full-stack web development, ML serving and MLOps, and retrieval-augmented generation, and used them to ship two production platforms, The Bullpen and StudyForesight.",
+    "stats": [
+        {
+            "label": "Projects Completed",
+            "value": 12
+        },
+        {
+            "label": "Credit hours Earned",
+            "value": 171
+        },
+        {
+            "label": "Undergraduate GPA",
+            "value": 3.08,
+            "max": 4,
+            "decimals": 2
+        },
+        {
+            "label": "Graduate GPA",
+            "value": 3.34,
+            "max": 4,
+            "decimals": 2
+        }
+    ],
+    "skillGroups": [
+        {
+            "title": "Languages",
+            "skills": [
+                "Python",
+                "TypeScript",
+                "JavaScript",
+                "Java",
+                "C/C++"
+            ]
+        },
+        {
+            "title": "Frameworks & Libraries",
+            "skills": [
+                "React",
+                "FastAPI",
+                "Spring Boot",
+                "Express",
+                "Flask",
+                "PyTorch",
+                "TensorFlow"
+            ]
+        },
+        {
+            "title": "Data & Infrastructure",
+            "skills": [
+                "PostgreSQL",
+                "pgvector",
+                "Redis",
+                "MongoDB",
+                "SQLite",
+                "Docker",
+                "AWS",
+                "Git",
+                "GitHub Actions (CI/CD)"
+            ]
+        },
+        {
+            "title": "AI / ML",
+            "skills": [
+                "Retrieval-augmented generation (RAG)",
+                "Vector search (HNSW)",
+                "ONNX Runtime",
+                "LightGBM",
+                "LLM evaluation",
+                "PINNs"
+            ]
+        }
+    ],
+    "timeline": [
+        {
+            "kind": "education",
+            "duration": "2025-2027",
+            "title": "MS in Software Development",
+            "organization": "Boston University",
+            "description": "Currently pursuing a Master of Science in Software Development (GPA 3.34). Completed coursework: Data Structures and Algorithms, Software Design and Patterns, Software Engineering, Advanced Programming Techniques, Information Structures with Python. Currently taking Frontend Web Development; Server-Side Web Development and Database Design are next in Spring 2027."
+        },
+        {
+            "kind": "work",
+            "duration": "July 2025 - Present",
+            "title": "ML Data Associate II",
+            "organization": "Amazon",
+            "description": "Design adversarial prompts to surface LLM failure modes and have evaluated 35,000+ multimodal training samples at ~98.5% quality and 2x standard throughput. Traced a ~4-point quality gap to task-level pass/fail scoring (at 96% per-question accuracy, ~25% of 7-point tasks fail) and proposed section-level scoring to leadership using a same-associate control across 17k audits. Co-built a multi-site ops KPI dashboard in AWS Quick, designing its 3-tier access model, validated imports, audit trail, and hashed anonymous leaderboards."
+        },
+        {
+            "kind": "education",
+            "duration": "2021-2025",
+            "title": "BS in Computer Engineering, Minor: Computer Science",
+            "organization": "University of Maine",
+            "description": "Completed Bachelor of Science in Computer Engineering with a Minor in Computer Science. Selected Courses: Software Engineering, Cloud Computing, Machine Learning, Project Management."
+        },
+        {
+            "kind": "work",
+            "duration": "May 2023-September 2024",
+            "title": "ML Research Assistant",
+            "organization": "Advanced Structures and Composites Center",
+            "description": "Designed a multi-fidelity active-learning system in PyTorch (physics-informed and feedforward neural networks) that replaced 28-100-day high-fidelity experiments with analytical low-fidelity models running in hours to days. Ported a 3,000-line MATLAB simulation codebase to modular Python, turning a manual process into an automated pipeline that runs unattended inside the active-learning loop. Served as one of three technical leads on a 10-person interdisciplinary research team, owning neural-network design and implementation."
+        }
+    ],
+    "contactEmail": "am.picard03@gmail.com",
+    "contactItems": [
+        {
+            "label": "Location",
+            "icon": "fas fa-map-marker-alt",
+            "text": "Brookline, Massachusetts"
+        },
+        {
+            "label": "Hometown",
+            "icon": "fas fa-map-marker-alt",
+            "text": "Caribou, Maine"
+        },
+        {
+            "label": "LinkedIn",
+            "icon": "fa-brands fa-linkedin-in",
+            "text": "linkedin.com/in/alexpicard0",
+            "href": "https://www.linkedin.com/in/alexpicard0/"
+        },
+        {
+            "label": "School Email",
+            "icon": "fa-solid fa-inbox",
+            "text": "apicard@bu.edu",
+            "href": "mailto:apicard@bu.edu"
+        },
+        {
+            "label": "Personal Email",
+            "icon": "fa-solid fa-inbox",
+            "text": "am.picard03@gmail.com",
+            "href": "mailto:am.picard03@gmail.com"
+        }
+    ],
+    "socialLinks": [
+        {
+            "label": "LinkedIn",
+            "icon": "fa-brands fa-linkedin-in",
+            "href": "https://www.linkedin.com/in/alexpicard0"
+        },
+        {
+            "label": "GitHub",
+            "icon": "fa-brands fa-github",
+            "href": "https://www.github.com/Alexm-picard"
+        }
+    ]
+}

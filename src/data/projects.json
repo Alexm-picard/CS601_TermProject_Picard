@@ -1,0 +1,180 @@
+{
+    "projects": [
+        {
+            "id": "the-bullpen",
+            "title": "The Bullpen",
+            "image": "img/bullpen-parks.jpg",
+            "alt": "The Bullpen park explorer: one batted ball scored in all 30 MLB parks",
+            "description": "A self-hosted baseball analytics platform I built and operate at thebullpen.net, serving four ML models (LightGBM pitch heads and a 30-park multi-head MLP) from a Java / Spring Boot API with in-process ONNX Runtime, achieving p99 34 ms at a verified 300 req/s. I wrote the ML systems layer from scratch: a model registry with feature-schema-hash enforcement, shadow A/B routing, drift detection, and a human-gated retraining queue that retrained the serving model on ~1.2M batted balls unattended in 96.8 minutes, cutting per-park calibration error 10x. Operated with production discipline: 2,400+ tests, CI-enforced temporal-leakage and ONNX parity checks, 28 Prometheus alerts, drilled backups, and written postmortems.",
+            "links": [
+                {
+                    "href": "https://thebullpen.net",
+                    "kind": "site"
+                },
+                {
+                    "href": "https://github.com/Alexm-picard/the-bullpen",
+                    "kind": "github"
+                }
+            ]
+        },
+        {
+            "id": "studyforesight",
+            "title": "StudyForesight",
+            "image": "img/studyforesight.jpg",
+            "alt": "StudyForesight landing page",
+            "description": "A full-stack RAG study platform (FastAPI/Python, React 19/TypeScript, Postgres + pgvector) deployed at studyforesight.com: an LLM tutor answers questions grounded only in the user's own uploads (PDFs, images via OCR, audio via Whisper, Word docs), with every answer citing its source passages. Features a two-stage retrieval pipeline (pgvector cosine search over an HNSW index plus Maximal Marginal Relevance reranking) fronted by a Redis semantic cache, a fault-tolerant idempotent ingestion pipeline with tenant isolation via Postgres row-level security, prompt-injection hardening, and a RAG-quality evaluation harness with synthetic load testing.",
+            "links": [
+                {
+                    "href": "https://studyforesight.com",
+                    "kind": "site"
+                },
+                {
+                    "href": "https://github.com/Alexm-picard/ai-study-program",
+                    "kind": "github"
+                }
+            ]
+        },
+        {
+            "id": "safedrop",
+            "title": "SafeDrop",
+            "image": "img/safedrop.jpg",
+            "alt": "SafeDrop landing page",
+            "description": "A multi-tenant equipment-checkout app (React 19, Express, MongoDB) built by a 5-person team for Boston University MET CS 673 (Sep - Oct 2026). Organizations keep a shared catalog of the gear they lend out, with a request, an approval, and a return recorded behind every item. As configuration lead I built the GitHub Actions CI/CD pipeline (CodeQL, OWASP ZAP, Docker) with automatic staging deploys, and implemented group-based access control.",
+            "links": [
+                {
+                    "href": "https://safe-drop-five.vercel.app",
+                    "kind": "site"
+                },
+                {
+                    "href": "https://github.com/Alexm-picard/SafeDrop",
+                    "kind": "github"
+                }
+            ]
+        },
+        {
+            "id": "multi-fidelity-physics-informed-neural-network",
+            "title": "Multi-Fidelity Physics-Informed Neural Network",
+            "image": "img/pinn-plot.jpg",
+            "alt": "Plot of MF-PINN output against high- and low-fidelity data for concrete compressive strength",
+            "description": "Final project for ECE 491 Deep Learning, built with Max Ernenwein: a PyTorch demonstration of how multi-fidelity physics-informed neural networks work, applied to the concrete compressive strength dataset, showing how a model trained on plentiful low-fidelity data can be corrected with sparse high-fidelity data. Builds on the multi-fidelity active-learning research I did at the Advanced Structures and Composites Center.",
+            "links": [
+                {
+                    "href": "https://github.com/Alexm-picard/Multi-Fidelity-Physics-Informed-Neural-Network",
+                    "kind": "github"
+                }
+            ]
+        },
+        {
+            "id": "pong-game",
+            "title": "Pong Game",
+            "image": "img/IMG_7237.jpg",
+            "alt": "",
+            "description": "This project was the final project for ECE 275 Sequential Logic Systems and it used a Quartus II Cyclone III FPGA and the basic controls were the switches for moving up and down, while a button on the FPGA was used to reset to the starting state. The game also included lives through the colors of the paddles. the green is full of lives, yellow means you lost one life, orange is you've lost two lives, and being on red means that there's one life left. Also to make the game harder, there is a hard mode implemented where it turns the ball into the background color to hide where it is going until it reaches around 100 pixels away from the side walls.",
+            "links": [
+                {
+                    "href": "http://www.github.com/Alexm-picard/Pong",
+                    "kind": "github"
+                }
+            ]
+        },
+        {
+            "id": "dc-dc-power-supply",
+            "title": "DC-DC Power Supply",
+            "image": "img/IMG_7238.jpg",
+            "alt": "",
+            "description": "This project was the final project for ECE 210 where we went through the whole process of developing a DC-DC boost converter. Through this project, we did all the math needed, along with running simulations with Ngspice, and MATLAB. Once our design met the design specification, we implemented it on a breadboard and debugged it until we met the specifications through measuring tools such as the Analog Digilent II and a voltmeter. Finally, throughout the process, we had to document our process steps and report them in a technical report.",
+            "links": [
+                {
+                    "href": "https://github.com/Alexm-picard/DC-DC-Boost",
+                    "kind": "github"
+                }
+            ]
+        },
+        {
+            "id": "risc-v-5-stage-pipeline-processor",
+            "title": "RISC-V 5 Stage Pipeline Processor",
+            "image": "img/ECE473_Presentation.jpg",
+            "alt": "",
+            "description": "This project was the final project for ECE 473 Computer Arch and Organization and it used Quartus, and an Altera Cyclone V FPGA. We used Verilog and block diagrams to build a simple 5 stage pipeline processor that has the implemented instructions from RISC-V. The processor has passed all 9 benchmark problems to test the processor including, but not limited to binary search and computing the fibonacci sequence. Code should work on github. If needed a zip file can be sent of 100% working design.",
+            "links": [
+                {
+                    "href": "http://www.github.com/Alexm-picard/ECE473_proc",
+                    "kind": "github"
+                }
+            ]
+        },
+        {
+            "id": "asl-interpreter",
+            "title": "ASL Interpreter",
+            "image": "img/asl-alphabet.png",
+            "alt": "",
+            "description": "Engineered a deep learning solution for American Sign Language translation using transfer learning on MobileNetV2, successfully recognizing ASL letters. Deployed edge computing implementation on Raspberry Pi 5 for optimized real-time inference.",
+            "links": [
+                {
+                    "href": "https://github.com/Alexm-picard/ASL-Interpreter",
+                    "kind": "github"
+                }
+            ]
+        },
+        {
+            "id": "financial-planner-web-application",
+            "title": "Financial Planner Web Application",
+            "image": "img/financial-planner.jpg",
+            "alt": "Financial Planner dashboard with sample data",
+            "description": "Built a full-stack financial management platform using React, TypeScript, and Firestore with real-time expense tracking and automated payment notifications. Implemented API integrations and a NoSQL database for scalable user data management.",
+            "links": [
+                {
+                    "href": "https://farhan-financial-planner.web.app/",
+                    "kind": "site"
+                },
+                {
+                    "href": "https://github.com/Alexm-picard/Financial-planner",
+                    "kind": "github"
+                }
+            ]
+        },
+        {
+            "id": "to-do-webpage-cloud",
+            "title": "To-Do Webpage (Cloud)",
+            "image": "img/cloud-todo.jpg",
+            "alt": "To-Do app form after adding a todo",
+            "description": "Containerized and deployed a multi-service web application with persistent state management using Docker and Redis. Implemented scalable cloud architecture on Jetstream2 for high-availability deployment.",
+            "links": [
+                {
+                    "href": "https://github.com/Alexm-picard/COS-442-Cloud-Computing-Final-Project",
+                    "kind": "github"
+                }
+            ]
+        },
+        {
+            "id": "gas-sensor-web-server",
+            "title": "Gas Sensor Web Server",
+            "image": "img/unnamed.jpg",
+            "alt": "",
+            "description": "This project involves using a Raspberry Pi 3B+ to intermittently poll a MiCS 5524 and SGP 30 to gather sensor reading and display them onto a web server using Python, Flask, Javascript, and HTML/TailwindCSS/CSS. This server isn't live as the sensors were borrowed.",
+            "links": [
+                {
+                    "href": "https://github.com/Alexm-picard/ECE471-Final-Project",
+                    "kind": "github"
+                }
+            ]
+        },
+        {
+            "id": "alfond-data-logger",
+            "title": "Alfond Data Logger",
+            "image": "img/images.jpg",
+            "alt": "",
+            "description": "This project is my senior project where we had to design and solder parts onto a PCB and produce microcontroller code for this device. Our project involved gathering data from a DS18B20, MS8607, and INA260, then this data was displayed on a SSD1306, and sent through Zigbee to a Raspberry Pi 4, which then saves this data into a CSV for future use in the arena.",
+            "links": [
+                {
+                    "href": "https://github.com/sidhb23/Alfond-Data-Logger",
+                    "kind": "github"
+                },
+                {
+                    "href": "https://github.com/Alexm-picard/AlfondDataLoggerCode",
+                    "kind": "github"
+                }
+            ]
+        }
+    ]
+}
