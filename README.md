@@ -12,9 +12,6 @@ npm run dev
 ```
 Then open the link provided inside of the terminal to view the site.
 
-**Contact Form**
-The contact form sends messages through FormSubmit (https://formsubmit.co) to my email. The first message sent triggers a one-time confirmation email from FormSubmit, and after it is confirmed the messages go straight to my inbox.
-
 **Helpful Sources in completing assignment**
 https://react.dev/learn/rendering-lists
 https://react.dev/learn/passing-props-to-a-component
